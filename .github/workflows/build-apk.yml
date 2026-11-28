@@ -5,7 +5,7 @@ on:
     branches: [main, develop]
   pull_request:
     branches: [main]
-  workflow_dispatch:  # Permite ejecutar manualmente desde la web
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -34,6 +34,12 @@ jobs:
           ndk-version: r27b
           build-tools-version: 34.0.0
           cmdline-tools-version: latest
+          cache-key: android-sdk-${{ runner.os }}-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+
+      - name: Accept Android SDK Licenses
+        run: |
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-34" "build-tools;34.0.0" "platform-tools" || true
 
       - name: Cache Gradle packages
         uses: actions/cache@v4
@@ -94,6 +100,12 @@ jobs:
           ndk-version: r27b
           build-tools-version: 34.0.0
           cmdline-tools-version: latest
+          cache-key: android-sdk-${{ runner.os }}-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+
+      - name: Accept Android SDK Licenses
+        run: |
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-34" "build-tools;34.0.0" "platform-tools" || true
 
       - name: Cache Gradle packages
         uses: actions/cache@v4
