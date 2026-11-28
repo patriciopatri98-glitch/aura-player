@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">Aura Player</string>
+
+    <!-- Permissions -->
+    <string name="permission_audio_title">Acceso a archivos de audio</string>
+    <string name="permission_audio_message">Aura Player necesita acceso a tus archivos de música para reproducirlos y gestionar descargas.</string>
+    <string name="permission_notification_title">Notificaciones</string>
+    <string name="permission_notification_message">Permite mostrar controles de reproducción y progreso de descargas.</string>
+    <string name="permission_storage_title">Almacenamiento</string>
+    <string name="permission_storage_message">Necesario para leer archivos de música y guardar descargas offline.</string>
+
+    <!-- Home -->
+    <string name="home_continue_playing">Continuar reproduciendo</string>
+    <string name="home_recently_played">Reproducido recientemente</string>
+    <string name="home_new_episodes">Episodios nuevos</string>
+    <string name="home_scan_music">Escanear música</string>
+    <string name="home_add_podcast">Agregar podcast</string>
+    <string name="home_search">Buscar</string>
+
+    <!-- Library -->
+    <string name="library_title">Biblioteca</string>
+    <string name="library_music">Música</string>
+    <string name="library_playlists">Listas</string>
+    <string name="library_artists">Artistas</string>
+    <string name="library_albums">Álbumes</string>
+    <string name="library_songs">Canciones</string>
+    <string name="library_genres">Géneros</string>
+    <string name="library_create_playlist">Crear lista</string>
+    <string name="library_no_music">No hay música aún</string>
+    <string name="library_add_files">Agrega archivos para empezar</string>
+
+    <!-- Search -->
+    <string name="search_hint">Buscar música, podcasts…</string>
+    <string name="search_recent">Búsquedas recientes</string>
+    <string name="search_browse">Explorar</string>
+    <string name="search_no_results">Sin resultados</string>
+    <string name="search_try_different">Prueba con otras palabras clave</string>
+
+    <!-- Downloads -->
+    <string name="downloads_title">Descargas</string>
+    <string name="downloads_all">Todos</string>
+    <string name="downloads_music">Música</string>
+    <string name="downloads_podcasts">Podcasts</string>
+    <string name="downloads_active">Activas</string>
+    <string name="downloads_completed">Completadas</string>
+    <string name="downloads_failed">Fallidas</string>
+    <string name="downloads_storage">Almacenamiento</string>
+    <string name="downloads_retry">Reintentar</string>
+    <string name="downloads_delete">Eliminar</string>
+    <string name="downloads_open">Abrir</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_playback">Reproducción</string>
+    <string name="settings_downloads">Descargas</string>
+    <string name="settings_podcasts">Podcasts</string>
+    <string name="settings_storage">Almacenamiento</string>
+    <string name="settings_advanced">Avanzado</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_accent_color">Color de acento</string>
+    <string name="settings_compact_mode">Modo compacto</string>
+    <string name="settings_now_playing_style">Estilo de reproducción</string>
+    <string name="settings_font_size">Tamaño de fuente</string>
+    <string name="settings_crossfade">Crossfade</string>
+    <string name="settings_gapless">Reproducción sin pausas</string>
+    <string name="settings_equalizer">Ecualizador</string>
+    <string name="settings_volume_normalization">Normalización de volumen</string>
+    <string name="settings_sleep_timer">Temporizador de apagado</string>
+    <string name="settings_music_quality">Calidad de música</string>
+    <string name="settings_podcast_quality">Calidad de podcasts</string>
+    <string name="settings_wifi_only">Solo Wi-Fi</string>
+    <string name="settings_storage_limit">Límite de almacenamiento</string>
+    <string name="settings_auto_delete">Auto-eliminar reproducidos</string>
+    <string name="settings_download_on_charge">Descargar solo cargando</string>
+    <string name="settings_podcast_auto_download">Auto-descargar nuevos episodios</string>
+    <string name="settings_podcast_skip_silence">Saltar silencios</string>
+    <string name="settings_podcast_speed">Velocidad por defecto</string>
+    <string name="settings_transcript_language">Idioma de transcripciones</string>
+    <string name="settings_media_folders">Carpetas de música</string>
+    <string name="settings_scan_library">Escanear biblioteca</string>
+    <string name="settings_clear_cache">Limpiar caché</string>
+    <string name="settings_delete_downloads">Eliminar todas las descargas</string>
+    <string name="settings_export_library">Exportar biblioteca (JSON)</string>
+    <string name="settings_import_library">Importar biblioteca (JSON)</string>
+    <string name="settings_permissions">Permisos</string>
+    <string name="settings_debug_logs">Registros de depuración</string>
+    <string name="settings_reset">Restablecer ajustes</string>
+    <string name="settings_version">Versión</string>
+    <string name="settings_licenses">Licencias de código abierto</string>
+    <string name="settings_privacy">Política de privacidad</string>
+    <string name="settings_feedback">Enviar comentarios</string>
+
+    <!-- Podcasts -->
+    <string name="podcasts_title">Podcasts</string>
+    <string name="podcasts_add">Agregar podcast</string>
+    <string name="podcasts_add_rss">Agregar por RSS</string>
+    <string name="podcasts_search">Buscar podcasts</string>
+    <string name="podcasts_no_subscriptions">No hay podcasts suscritos</string>
+    <string name="podcasts_subscribe_help">Suscríbete a un podcast para ver sus episodios aquí</string>
+    <string name="podcast_episodes">Episodios</string>
+    <string name="podcast_about">Acerca de</string>
+    <string name="podcast_subscribe">Suscribirse</string>
+    <string name="podcast_unsubscribe">Desuscribirse</string>
+    <string name="podcast_auto_download">Auto-descargar</string>
+    <string name="podcast_keep_unplayed">Mantener no reproducidos</string>
+    <string name="podcast_skip_silence">Saltar silencios</string>
+    <string name="podcast_speed">Velocidad</string>
+
+    <!-- Player -->
+    <string name="player_play">Reproducir</string>
+    <string name="player_pause">Pausar</string>
+    <string name="player_next">Siguiente</string>
+    <string name="player_previous">Anterior</string>
+    <string name="player_shuffle">Aleatorio</string>
+    <string name="player_repeat">Repetir</string>
+    <string name="player_queue">Cola</string>
+    <string name="player_lyrics">Letra</string>
+    <string name="player_chapters">Capítulos</string>
+    <string name="player_transcript">Transcripción</string>
+    <string name="player_sleep_timer">Temporizador</string>
+    <string name="player_speed">Velocidad</string>
+    <string name="player_cast">Transmitir</string>
+
+    <!-- Empty States -->
+    <string name="empty_no_media">No hay contenido</string>
+    <string name="empty_add_content">Agrega contenido para empezar</string>
+    <string name="empty_no_permission">Permiso necesario</string>
+    <string name="empty_grant_permission">Concede acceso para continuar</string>
+    <string name="empty_network_error">Sin conexión</string>
+    <string name="empty_check_connection">Verifica tu conexión a internet</string>
+    <string name="empty_storage_full">Almacenamiento lleno</string>
+    <string name="empty_free_space">Libera espacio para continuar</string>
+
+    <!-- Actions -->
+    <string name="action_retry">Reintentar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">Aceptar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_more">Más</string>
+    <string name="action_settings">Ajustes</string>
+</resources>
